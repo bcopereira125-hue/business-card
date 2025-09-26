@@ -1,0 +1,59 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     height: 100vh;
+}
+
+.avatar {
+    border-radius: 30%;
+    width: 150px;
+    filter: grayscale(100%);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+        
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: linear-gradient(to right, grey 3%, white 50%);
+    color: black;
+    border: 0.5px solid grey;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.name{
+    font-size: x-large;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
